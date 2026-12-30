@@ -7,6 +7,10 @@
 
 Repositorio de grado de producción que implementa una arquitectura **Retrieval-Augmented Generation (RAG)** asíncrona, enfocándose en la soberanía de los datos (local-first) y el rendimiento determinista escalado sobre aceleradores de hardware NVIDIA. 
 
+**Flujo de una consulta** · Documento → fragmentos en Qdrant → búsqueda híbrida → reordenamiento → respuesta con citas.
+
+[Ver el diagrama completo](#-arquitectura-de-ingestión-y-recuperación) · [Ejecutar con Docker](#-ejecución-y-despliegue-docker) · [Ver métricas de validación](#-métricas-de-validación)
+
 ## ⚙️ Enterprise Features (Data Engineering & Hardware)
 
 El sistema integra componentes rigurosos para solventar los fallos típicos (alucinaciones, pérdida del contexto y cuellos de botella CPU) de los RAG convencionales:
